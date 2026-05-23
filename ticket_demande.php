@@ -1,7 +1,7 @@
 <?php
 session_start();
 require_once 'config/database.php';
- // Pour dompdf (installation: composer require dompdf/dompdf)
+ // Pour dompdf (installation: composer require dompdf/dompd f)
 
 use Dompdf\Dompdf;
 use Dompdf\Options;
